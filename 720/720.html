@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>猜数字谜题</title>
+</head>
+<body>
+
+    <h1>猜数字谜题</h1>
+    <p>谜题：我心里想的数字，加上 7 等于 20，这个数字是多少？</p>
+
+    <form>
+        请输入你的答案：
+        <input type="number" id="num">
+        <input type="button" value="提交" onclick="check()">
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        function check(){
+            var n = document.getElementById("num").value;
+            if(n == 13){
+                document.getElementById("result").innerHTML = "猜对了!答案是 13";
+            }else{
+                document.getElementById("result").innerHTML = "不对哦，再想想!";
+            }
+        }
+    </script>
+
+</body>
+</html>
